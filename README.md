@@ -1,11 +1,8 @@
-# 🔬 CMLRE Scientific Platform
+# Marine research platform prototype
 
-**Centre for Marine Living Resources and Ecology (CMLRE)**  
-*Ministry of Earth Sciences, Government of India*
+A proof of concept for bringing marine research datasets and visualizations into one workspace. The Centre for Marine Living Resources and Ecology (CMLRE) is the research context named in the project. This repository documents the prototype, not an official agency service or a validated scientific system.
 
-## 📋 Overview
-
-The CMLRE Scientific Platform is an advanced AI-enabled digital platform designed to integrate heterogeneous and high-volume marine datasets from oceanography, taxonomy, morphology, and molecular biology into a unified system. This platform addresses the critical need for cross-domain integration, real-time visualization, and advanced analytics in marine ecosystem research.
+The sections below describe the project's intended modules and setup.
 
 ## 🎯 Key Features
 
@@ -245,5 +242,4 @@ docker run -p 8501:8501 cmlre-platform
 
 ---
 
-**CMLRE Scientific Platform** - Empowering India's Marine Research Community  
-*Ministry of Earth Sciences, Government of India*
+Marine research platform prototype.
